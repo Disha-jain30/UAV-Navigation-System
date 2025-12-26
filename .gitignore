@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Large data files
+data/*.mp4
+data/*.MP4
+data/*.tif
+data/*.srt
+data/*.SRT
+
+# Keep small result files
+!data/*.csv
+!data/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
